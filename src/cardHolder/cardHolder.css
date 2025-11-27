@@ -1,0 +1,23 @@
+.cart-holder {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.cart-holder__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 36px;
+    width: 100%;
+}
+
+.reset-button {
+    width: 140px;
+    height: 36px;
+    border-radius: var(--border-radius-input);
+    border: none;
+    background-color: var(--color-white);
+    color: var(--color-reset-button);
+    cursor: pointer;
+}
